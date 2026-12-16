@@ -1,0 +1,63 @@
+# Managed by github/ in the infra repo (var.repos, `dependabot`). Edits here are overwritten.
+"updates":
+- "cooldown":
+    "default-days": 3
+  "directories":
+  - "/"
+  "groups":
+    "minor-and-patch":
+      "applies-to": "version-updates"
+      "patterns":
+      - "*"
+      "update-types":
+      - "minor"
+      - "patch"
+    "security":
+      "applies-to": "security-updates"
+      "patterns":
+      - "*"
+      "update-types":
+      - "minor"
+      - "patch"
+  "ignore":
+  - "dependency-name": "*"
+    "update-types":
+    - "version-update:semver-major"
+  "open-pull-requests-limit": 5
+  "package-ecosystem": "github-actions"
+  "schedule":
+    "day": "monday"
+    "interval": "weekly"
+    "time": "07:00"
+    "timezone": "Asia/Kolkata"
+- "cooldown":
+    "default-days": 3
+  "directories":
+  - "/"
+  "groups":
+    "minor-and-patch":
+      "applies-to": "version-updates"
+      "patterns":
+      - "*"
+      "update-types":
+      - "minor"
+      - "patch"
+    "security":
+      "applies-to": "security-updates"
+      "patterns":
+      - "*"
+      "update-types":
+      - "minor"
+      - "patch"
+  "ignore":
+  - "dependency-name": "*"
+    "update-types":
+    - "version-update:semver-major"
+  "open-pull-requests-limit": 0
+  "package-ecosystem": "maven"
+  "schedule":
+    "day": "monday"
+    "interval": "weekly"
+    "time": "07:00"
+    "timezone": "Asia/Kolkata"
+"version": 2
