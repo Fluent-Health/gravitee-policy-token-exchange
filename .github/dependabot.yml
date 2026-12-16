@@ -1,0 +1,66 @@
+# Managed by github/ in the infra repo (var.repos, `dependabot`). Edits here are overwritten.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directories:
+      - /
+    schedule:
+      interval: weekly
+    # 0 turns version updates off and leaves security updates on.
+    open-pull-requests-limit: 5
+    cooldown:
+      default-days: 3
+    ignore:
+      - dependency-name: >-
+          *
+        update-types:
+          - version-update:semver-major
+    groups:
+      minor-and-patch:
+        applies-to: version-updates
+        patterns:
+          - >-
+            *
+        update-types:
+          - minor
+          - patch
+      security:
+        applies-to: security-updates
+        patterns:
+          - >-
+            *
+        update-types:
+          - minor
+          - patch
+
+  - package-ecosystem: maven
+    directories:
+      - /
+    schedule:
+      interval: weekly
+    # 0 turns version updates off and leaves security updates on.
+    open-pull-requests-limit: 0
+    cooldown:
+      default-days: 3
+    ignore:
+      - dependency-name: >-
+          *
+        update-types:
+          - version-update:semver-major
+    groups:
+      minor-and-patch:
+        applies-to: version-updates
+        patterns:
+          - >-
+            *
+        update-types:
+          - minor
+          - patch
+      security:
+        applies-to: security-updates
+        patterns:
+          - >-
+            *
+        update-types:
+          - minor
+          - patch
